@@ -11,7 +11,7 @@ It is designed to explore and implement core digital payment workflows—includi
 
 * **Backend:** Java, Spring Boot (Spring Web, Spring Data JPA, Spring Security)
 * **Frontend:** React, Vite, Tailwind CSS
-* **Database:** PostgreSQL / MySQL *(Update with your preferred DB)*
+* **Database:** MySQL 
 * **DevOps & Containerization:** Docker, Docker Compose
 
 ---
